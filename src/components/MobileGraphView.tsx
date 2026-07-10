@@ -32,8 +32,8 @@ const nodeHeight = 120;
 
 export function MobileGraphView() {
   const store = useAppStore();
-  const [nodes, setNodes, onNodesChange] = useNodesState([]);
-  const [edges, setEdges, onEdgesChange] = useEdgesState([]);
+  const [nodes, setNodes, onNodesChange] = useNodesState<Node>([]);
+  const [edges, setEdges, onEdgesChange] = useEdgesState<Edge>([]);
   
   const [focusedMateriaId, setFocusedMateriaId] = useState<string | null>(null);
   const [detailsMateria, setDetailsMateria] = useState<Materia | null>(null);

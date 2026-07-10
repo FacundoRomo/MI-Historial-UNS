@@ -23,7 +23,7 @@ export default function App() {
               <Menu className="mr-2 h-4 w-4" /> Estadísticas y Optativas
             </Button>
           </SheetTrigger>
-          <SheetContent side="left" className="w-[400px] sm:w-[540px] overflow-y-auto bg-[#0D1117] border-[#30363D] text-[#C9D1D9] z-[200]">
+          <SheetContent side="left" className="w-[90vw] sm:w-[540px] overflow-y-auto bg-[#0D1117] border-[#30363D] text-[#C9D1D9] z-[200]">
             <SheetHeader className="mb-6">
               <SheetTitle className="text-white">Menú Académico</SheetTitle>
             </SheetHeader>

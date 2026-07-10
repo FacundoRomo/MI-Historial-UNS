@@ -26,8 +26,8 @@ const nodeHeight = 120;
 
 export function GraphView() {
   const store = useAppStore();
-  const [nodes, setNodes, onNodesChange] = useNodesState([]);
-  const [edges, setEdges, onEdgesChange] = useEdgesState([]);
+  const [nodes, setNodes, onNodesChange] = useNodesState<Node>([]);
+  const [edges, setEdges, onEdgesChange] = useEdgesState<Edge>([]);
   const [selectedMateria, setSelectedMateria] = useState<Materia | null>(null);
 
   // Inicializar solo con materias de 1er año
