@@ -177,6 +177,12 @@ export function MobileFeedView() {
                   </div>
                   <h2 className="text-[#C9D1D9] text-lg font-bold mb-4">{detailsMateria.nombre}</h2>
                   
+                  {progreso?.notaFinal && progreso.estado === 'aprobada' && (
+                    <div className="mb-4 bg-[#2EA043]/10 border border-[#2EA043]/30 text-[#7CE38B] font-mono px-4 py-2 rounded-sm inline-block">
+                      Nota Final: <span className="font-bold text-xl">{progreso.notaFinal}</span>
+                    </div>
+                  )}
+                  
                   <Button 
                     className="w-full bg-[#161B22] border border-[#30363D] text-[#C9D1D9] hover:bg-[#30363D]"
                     onClick={() => {
